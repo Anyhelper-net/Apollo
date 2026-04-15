@@ -1,0 +1,5 @@
+{
+  "name": "本地版: AnyJob Apollo",
+  "description": "A modern web app to enrich LinkedIn profiles using the Apollo.io API, displaying the data as a clean resume.",
+  "requestFramePermissions": []
+}
